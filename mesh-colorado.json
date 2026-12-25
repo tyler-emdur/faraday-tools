@@ -1,1 +1,1 @@
-{"type":"FeatureCollection","generated":"2026-12-25T01:39:54.357068+00:00","validTime":"2026-12-25T01:30:00+00:00","product":"MESH_Max_1440min","bias":0.85,"maxInch":0.83,"features":[{"type":"Feature","properties":{"sev":1,"label":"0.75\u20131\""},"geometry":{"type":"Polygon","coordinates":[[[-104.3,38.94],[-104.31,38.93],[-104.3,38.93],[-104.3,38.94]]]}}]}
+{"type":"FeatureCollection","generated":"2026-12-25T08:51:22.535630+00:00","validTime":"2026-12-25T08:30:00+00:00","product":"MESH_Max_1440min","bias":0.85,"maxInch":0.0,"features":[]}
